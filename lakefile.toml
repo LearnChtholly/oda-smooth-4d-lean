@@ -1,0 +1,17 @@
+name = "Oda4D"
+version = "0.1.0"
+keywords = ["math"]
+defaultTargets = ["Oda4D"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "CommonFan"
+git = "https://github.com/LearnChtholly/oda-smooth-3d-lean.git"
+rev = "d033b67a42c68991532ab32dfdb82ab1ed318eb7"
+
+[[lean_lib]]
+name = "Oda4D"
